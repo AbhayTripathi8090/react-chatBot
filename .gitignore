@@ -6,10 +6,6 @@ dist/
 build/
 
 # Environment variables (API keys)
-.env
-.env.local
-.env.development
-.env.production
 
 # Logs
 npm-debug.log*
@@ -18,7 +14,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Editor folders
-.vscode/
 .idea/
 
 # System files
@@ -29,3 +24,7 @@ Thumbs.db
 .cache/
 .eslintcache
 .parcel-cache/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
